@@ -1,0 +1,5 @@
+File_ID,Source_Type,Core_Pain_Point,Agent_Processing_Flow,Expected_Output
+ZOE_01,Live Stream VOD (.mkv),Video export failure & No subtitles,PreprocessingAgent -> Video-to-MP4 & Audio Extraction,Clean .mp3 file
+AUDIO_02,Academic Lecture,High density of unknown vocabulary,MultimodalParsingAgent -> CoT Semantic Extraction,List of advanced vocabulary with context
+AUDIO_03,Native Conversation,Unclear phonetic linking & elision,MultimodalParsingAgent -> Phonetic Pattern Matching,Explicit markers for "matter of fact" linking
+SCHED_04,Aggregated Data,Lack of execution in daily practice,SchedulingAgent -> Time-blocking Algorithm,30-minute actionable Markdown checklist
